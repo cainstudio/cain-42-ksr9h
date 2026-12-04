@@ -1,0 +1,120 @@
+{
+ "schema": "cain42.ksr9h.sync.v1",
+ "generated_at": "2026-12-01T22:17:19Z",
+ "checks": [
+  {
+   "surface": "cainstudio",
+   "file": "ksr9h.html",
+   "status": 200,
+   "bytes": 40490,
+   "ok": true
+  },
+  {
+   "surface": "cainstudio",
+   "file": "ksr9h-snapshot.json",
+   "status": 200,
+   "bytes": 2016,
+   "ok": true
+  },
+  {
+   "surface": "cainstudio",
+   "file": "ksr9g.html",
+   "status": 200,
+   "bytes": 43473,
+   "ok": true
+  },
+  {
+   "surface": "cainstudio",
+   "file": "ksr9f.html",
+   "status": 200,
+   "bytes": 43704,
+   "ok": true
+  },
+  {
+   "surface": "mcpgate",
+   "file": "ksr9h.html",
+   "status": 200,
+   "bytes": 35837,
+   "ok": true
+  },
+  {
+   "surface": "mcpgate",
+   "file": "ksr9h-snapshot.json",
+   "status": 200,
+   "bytes": 2016,
+   "ok": true
+  },
+  {
+   "surface": "mcpgate",
+   "file": "ksr9g.html",
+   "status": 200,
+   "bytes": 38820,
+   "ok": true
+  },
+  {
+   "surface": "mcpgate",
+   "file": "ksr9f.html",
+   "status": 200,
+   "bytes": 39051,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "file": "ksr9h.html",
+   "status": 200,
+   "bytes": 26782,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "file": "ksr9h-snapshot.json",
+   "status": 200,
+   "bytes": 2016,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "file": "ksr9g.html",
+   "status": 200,
+   "bytes": 29765,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "file": "ksr9f.html",
+   "status": 200,
+   "bytes": 29996,
+   "ok": true
+  },
+  {
+   "surface": "hf",
+   "file": "ksr9h.html",
+   "status": 200,
+   "bytes": 3593,
+   "ok": true
+  },
+  {
+   "surface": "hf",
+   "file": "ksr9h-snapshot.json",
+   "status": 200,
+   "bytes": 2016,
+   "ok": true
+  },
+  {
+   "surface": "hf",
+   "file": "ksr9g.html",
+   "status": 200,
+   "bytes": 3960,
+   "ok": true
+  },
+  {
+   "surface": "hf",
+   "file": "ksr9f.html",
+   "status": 200,
+   "bytes": 3766,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "audit_mirror": "UNREACHABLE_DNS"
+}

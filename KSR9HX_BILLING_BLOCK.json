@@ -1,0 +1,14 @@
+{
+ "schema": "cain42.ksr9h.live-critique-block.v1",
+ "study": "KSR-9H",
+ "attempted_at": "2026-12-01T22:00:00Z",
+ "model": "claude-haiku-4-5-20251001",
+ "http_status": 400,
+ "provider_error": "invalid_request_error: Your credit balance is too low to access the Anthropic API.",
+ "request_id": "req_011ChbnGF6vtemf5YHZCw3fX",
+ "class": "BLOCKED_BILLING",
+ "model_calls": 0,
+ "tokens": 0,
+ "cost_usd": 0.0,
+ "effect": "No critique was produced or published. The KSR-9H scientific record is unchanged. This is a resource blocker, not a result."
+}
